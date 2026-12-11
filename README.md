@@ -26,6 +26,9 @@ und zusätzlich `version` (nur A–Z a–z 0–9 . _ -). Weicht die Version von 
 - Idempotent: Ein zweiter Lauf (Update) überschreibt die alte Fassung und behält Benutzerdaten.
 - Am Ende `sync`: ein harter Neustart ohne `sync` hinterlässt leere Dateien.
 - Exit 0 heißt Erfolg. Bei Fehler bleibt die alte Kachel stehen. Ausgaben landen in `/opt/launcher/log/launcher.log`.
+- Fortschritt: Der Launcher zeigt während der Installation die letzte Ausgabezeile an (also `echo "Lade …"` vor jedem Schritt).
+  Downloads mit `curl -fL#`: Endet eine Zeile auf eine Prozentzahl, wird daraus ein Fortschrittsbalken.
+  Bei einem Fehler erscheint die letzte Zeile als Meldung.
 - Zeitlimit 10 Minuten. SELECT+START 2 s bricht ab.
 
 ## Hinweis zur Sicherheit
