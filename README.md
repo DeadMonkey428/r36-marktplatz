@@ -41,6 +41,7 @@ und zusätzlich `version` (nur A–Z a–z 0–9 . _ -). Weicht die Version von 
 | `70-moonlight` | Moonlight: Spiele vom PC streamen (Sunshine) | PortMaster-Port `moonlight.zip` | Release-Tag (wie oben) |
 | `75-audiofilus` | Audiofilus: Musik, Webradio, Podcasts, Navidrome | PortMaster-Port `audiofilus.zip` | Release-Tag |
 | `80-retsend` | Retsend: Dateien per LocalSend tauschen | PortMaster-Port `retsend.zip` | Release-Tag |
+| `85-koreader` | KOReader: E-Books, OPDS (z. B. BookOrbit), Fortschritts-Sync | PortMaster-Port `koreader.zip` | Release-Tag; install.sh entpackt die innere Zip und lässt bei Updates `settings/` stehen |
 
 PortMaster-Ports haben keine eigene Versionsnummer. Eine Zip liegt nur im Release, in dem sie gebaut wurde.
 Den Tag findet man in `ports.json` des neuesten Releases unter `source.url`.
@@ -54,6 +55,7 @@ Kartengrafiken (Logo in `logo.svg` bzw. `logo.png` im App-Ordner):
 - Moonlight: moonlight-qt `app/res/moonlight.svg` (GPL-3.0), umgefärbt
 - Audiofilus: `site/img/icon-256.png` aus juanvillacortac/audiofilus (MIT)
 - Retsend: `resources/icon/retsend-mark.svg` aus mxmgorin/retsend (GPL-3.0)
+- KOReader: `resources/koreader.svg` aus koreader/koreader (AGPL-3.0)
 - RomM: Grout-Logo (`logo.png` aus `Grout-ArkOS.zip`, rommapp/grout, MIT)
 Neue Karte: `logo.svg` in den App-Ordner, dann im Launcher-Projekt `bash tools/build.sh cards <pfad>/apps`.
 
