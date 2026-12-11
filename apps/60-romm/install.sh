@@ -8,11 +8,13 @@ echo "Lade Grout $LAUNCHER_APP_VERSION"
 curl -fL# --max-time 300 -o "$tmp/grout.zip" "$url"
 echo "Entpacke"
 unzip -q "$tmp/grout.zip" -d "$tmp/x"
-[ -f /roms/ports/Grout/config.json ] && cp /roms/ports/Grout/config.json "$tmp/config.json"
+# Sicherung neben dem Ziel: uebersteht einen Abbruch mitten im Kopieren, der naechste Lauf nimmt sie wieder
+bak=/roms/ports/.grout-config.json
+[ -f /roms/ports/Grout/config.json ] && cp /roms/ports/Grout/config.json "$bak"
 echo "Kopiere nach /roms/ports"
 rm -rf /roms/ports/Grout
 cp -r "$tmp/x/Grout" "$tmp/x/Grout.sh" /roms/ports/
-[ -f "$tmp/config.json" ] && cp "$tmp/config.json" /roms/ports/Grout/config.json
+[ -f "$bak" ] && cp "$bak" /roms/ports/Grout/config.json && rm -f "$bak"
 rm -rf "$tmp"
 sync
 echo "Grout $LAUNCHER_APP_VERSION installiert"
