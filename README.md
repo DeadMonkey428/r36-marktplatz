@@ -44,10 +44,17 @@ und zusätzlich `version` (nur A–Z a–z 0–9 . _ -). Weicht die Version von 
 
 PortMaster-Ports haben keine eigene Versionsnummer. Eine Zip liegt nur im Release, in dem sie gebaut wurde.
 Den Tag findet man in `ports.json` des neuesten Releases unter `source.url`.
+Ändert sich nur etwas im Katalog (Karte, Anpassung in `install.sh`), bekommt `version` die Endung `-r1`, `-r2` …
+(`<Tag>-rN`); `install.sh` schneidet sie mit `${LAUNCHER_APP_VERSION%-r*}` ab. So sehen installierte Geräte ein Update.
 Ports ohne Sonderwünsche installiert `install.sh` mit `harbourmaster install <url>` (PortMasters eigener Installer,
 der Port erscheint dann auch in PortMaster als installiert) und entfernt sie mit `harbourmaster uninstall <zip>`.
 
-Kartengrafiken: Jellyfin-Logo aus jellyfin-ux (CC BY-SA 4.0), die übrigen Symbole selbst gezeichnet (`logo.svg`).
+Kartengrafiken (Logo in `logo.svg` bzw. `logo.png` im App-Ordner):
+- Jellyfin: jellyfin-ux (CC BY-SA 4.0)
+- Moonlight: moonlight-qt `app/res/moonlight.svg` (GPL-3.0), umgefärbt
+- Audiofilus: `site/img/icon-256.png` aus juanvillacortac/audiofilus (MIT)
+- Retsend: `resources/icon/retsend-mark.svg` aus mxmgorin/retsend (GPL-3.0)
+- RomM: selbst gezeichnet
 Neue Karte: `logo.svg` in den App-Ordner, dann im Launcher-Projekt `bash tools/build.sh cards <pfad>/apps`.
 
 ## Hinweis zur Sicherheit
