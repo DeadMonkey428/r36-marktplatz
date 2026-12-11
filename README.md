@@ -27,9 +27,22 @@ und zusätzlich `version` (nur A–Z a–z 0–9 . _ -). Weicht die Version von 
 - Am Ende `sync`: ein harter Neustart ohne `sync` hinterlässt leere Dateien.
 - Exit 0 heißt Erfolg. Bei Fehler bleibt die alte Kachel stehen. Ausgaben landen in `/opt/launcher/log/launcher.log`.
 - Fortschritt: Der Launcher zeigt während der Installation die letzte Ausgabezeile an (also `echo "Lade …"` vor jedem Schritt).
-  Downloads mit `curl -fL#`: Endet eine Zeile auf eine Prozentzahl, wird daraus ein Fortschrittsbalken.
+  Downloads mit `curl -fL#`: Endet eine Zeile auf eine Prozentzahl (oder auf `12.3 MB / 52.8 MB` wie bei harbourmaster),
+  wird daraus ein Fortschrittsbalken.
   Bei einem Fehler erscheint die letzte Zeile als Meldung.
 - Zeitlimit 10 Minuten. SELECT+START 2 s bricht ab.
+
+## Apps
+
+| Ordner | App | Quelle | `version` |
+|---|---|---|---|
+| `20-jellyfin` | Jellyfin über Switchfin | PortMaster-Port `switchfin.zip` | Release-Tag in PortsMaster/PortMaster-New, in dem die Zip liegt |
+| `60-romm` | RomM über Grout | github.com/rommapp/grout, `Grout-ArkOS.zip` | Grout-Version (braucht RomM ≥ erste drei Stellen) |
+
+PortMaster-Ports haben keine eigene Versionsnummer. Eine Zip liegt nur im Release, in dem sie gebaut wurde.
+Den Tag findet man in `ports.json` des neuesten Releases unter `source.url`.
+
+Kartengrafiken: Jellyfin-Logo aus jellyfin-ux (CC BY-SA 4.0).
 
 ## Hinweis zur Sicherheit
 
