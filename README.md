@@ -54,7 +54,7 @@ Kartengrafiken (Logo in `logo.svg` bzw. `logo.png` im App-Ordner):
 - Moonlight: moonlight-qt `app/res/moonlight.svg` (GPL-3.0), umgefärbt
 - Audiofilus: `site/img/icon-256.png` aus juanvillacortac/audiofilus (MIT)
 - Retsend: `resources/icon/retsend-mark.svg` aus mxmgorin/retsend (GPL-3.0)
-- RomM: selbst gezeichnet
+- RomM: Grout-Logo (`logo.png` aus `Grout-ArkOS.zip`, rommapp/grout, MIT)
 Neue Karte: `logo.svg` in den App-Ordner, dann im Launcher-Projekt `bash tools/build.sh cards <pfad>/apps`.
 
 ## Hinweis zur Sicherheit
