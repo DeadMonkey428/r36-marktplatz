@@ -38,11 +38,17 @@ und zusätzlich `version` (nur A–Z a–z 0–9 . _ -). Weicht die Version von 
 |---|---|---|---|
 | `20-jellyfin` | Jellyfin über Switchfin | PortMaster-Port `switchfin.zip` | Release-Tag in PortsMaster/PortMaster-New, in dem die Zip liegt |
 | `60-romm` | RomM über Grout | github.com/rommapp/grout, `Grout-ArkOS.zip` | Grout-Version (braucht RomM ≥ erste drei Stellen) |
+| `70-moonlight` | Moonlight: Spiele vom PC streamen (Sunshine) | PortMaster-Port `moonlight.zip` | Release-Tag (wie oben) |
+| `75-audiofilus` | Audiofilus: Musik, Webradio, Podcasts, Navidrome | PortMaster-Port `audiofilus.zip` | Release-Tag |
+| `80-retsend` | Retsend: Dateien per LocalSend tauschen | PortMaster-Port `retsend.zip` | Release-Tag |
 
 PortMaster-Ports haben keine eigene Versionsnummer. Eine Zip liegt nur im Release, in dem sie gebaut wurde.
 Den Tag findet man in `ports.json` des neuesten Releases unter `source.url`.
+Ports ohne Sonderwünsche installiert `install.sh` mit `harbourmaster install <url>` (PortMasters eigener Installer,
+der Port erscheint dann auch in PortMaster als installiert) und entfernt sie mit `harbourmaster uninstall <zip>`.
 
-Kartengrafiken: Jellyfin-Logo aus jellyfin-ux (CC BY-SA 4.0).
+Kartengrafiken: Jellyfin-Logo aus jellyfin-ux (CC BY-SA 4.0), die übrigen Symbole selbst gezeichnet (`logo.svg`).
+Neue Karte: `logo.svg` in den App-Ordner, dann im Launcher-Projekt `bash tools/build.sh cards <pfad>/apps`.
 
 ## Hinweis zur Sicherheit
 

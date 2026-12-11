@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="496" height="584" viewBox="0 0 496 584">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0B0716"/><stop offset=".6" stop-color="#170F28"/><stop offset="1" stop-color="#0B0716"/>
+    </linearGradient>
+    <radialGradient id="halo" cx=".5" cy=".44" r=".55">
+      <stop offset="0" stop-color="#4D8DFF" stop-opacity=".38"/><stop offset="1" stop-color="#4D8DFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity=".25"/>
+    </linearGradient>
+    <mask id="m"><rect y="430" width="496" height="154" fill="url(#fade)"/></mask>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="line" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="496" height="584" fill="url(#bg)"/>
+  <rect width="496" height="584" fill="url(#halo)"/>
+  <g stroke="#4D8DFF" stroke-width="2" mask="url(#m)" filter="url(#line)"><line x1="0" y1="430" x2="496" y2="430" opacity="1"/><line x1="0" y1="444" x2="496" y2="444" opacity="0.9"/><line x1="0" y1="464" x2="496" y2="464" opacity="0.8"/><line x1="0" y1="494" x2="496" y2="494" opacity="0.7"/><line x1="0" y1="538" x2="496" y2="538" opacity="0.6"/><line x1="48" y1="430" x2="-502" y2="584"/><line x1="88" y1="430" x2="-352" y2="584"/><line x1="128" y1="430" x2="-202" y2="584"/><line x1="168" y1="430" x2="-52" y2="584"/><line x1="208" y1="430" x2="98" y2="584"/><line x1="248" y1="430" x2="248" y2="584"/><line x1="288" y1="430" x2="398" y2="584"/><line x1="328" y1="430" x2="548" y2="584"/><line x1="368" y1="430" x2="698" y2="584"/><line x1="408" y1="430" x2="848" y2="584"/><line x1="448" y1="430" x2="998" y2="584"/></g>
+  <g filter="url(#glow)"><svg x="88" y="96" width="320" height="320" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 26 26" fill="none" stroke="#4D8DFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/><path d="M16.9 3.9v4.4l3.5-2.2z" fill="#4D8DFF" stroke-width="1.2"/></svg></g>
+</svg>
